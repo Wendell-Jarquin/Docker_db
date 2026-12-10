@@ -1,0 +1,19 @@
+# Datos persistentes de las bases de datos (no subir al repositorio)
+/data/
+
+# Logs
+*.log
+logs/
+
+# Dependencias de proyectos
+/www/**/vendor/
+/www/**/node_modules/
+
+# Archivos de entorno de tus proyectos
+/www/**/.env
+/www/**/.env.*
+!/www/**/.env.example
+
+# Sistema
+.DS_Store
+Thumbs.db
