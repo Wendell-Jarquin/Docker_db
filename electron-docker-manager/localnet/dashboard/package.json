@@ -1,0 +1,14 @@
+{
+  "name": "local-net-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Panel para encender/apagar los servicios del stack Local Net",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dockerode": "^4.0.7",
+    "express": "^4.21.2"
+  }
+}

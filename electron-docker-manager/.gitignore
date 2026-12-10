@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+localnet/.env.runtime
+localnet/data/
+localnet/dashboard/frontend/node_modules/
+localnet/dashboard/frontend/dist/

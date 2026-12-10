@@ -1,0 +1,26 @@
+{
+  "name": "electron-docker-manager",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Interfaz de escritorio (Electron + Vite + React) para administrar y desplegar servicios en Docker Desktop",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "start": "concurrently -k -n VITE,ELECTRON -c cyan,magenta \"vite\" \"wait-on http://localhost:5173 && electron .\"",
+    "electron": "electron .",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^8.2.2",
+    "electron": "^31.0.0",
+    "vite": "^5.3.1",
+    "wait-on": "^7.2.0"
+  }
+}
